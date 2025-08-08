@@ -1,0 +1,18 @@
+{
+  "files": {
+    "main.css": "/tamilprabaharancode/Shoppingcart/static/css/main.41215f20.css",
+    "main.js": "/tamilprabaharancode/Shoppingcart/static/js/main.ecae778d.js",
+    "static/js/453.34fc5c63.chunk.js": "/tamilprabaharancode/Shoppingcart/static/js/453.34fc5c63.chunk.js",
+    "static/media/download (2).jpeg": "/tamilprabaharancode/Shoppingcart/static/media/download (2).60665fbcd6ce105a70fd.jpeg",
+    "static/media/download (4).jpeg": "/tamilprabaharancode/Shoppingcart/static/media/download (4).653702a3866cce16571d.jpeg",
+    "static/media/download (3).jpeg": "/tamilprabaharancode/Shoppingcart/static/media/download (3).ba19f55a8728a517f4df.jpeg",
+    "index.html": "/tamilprabaharancode/Shoppingcart/index.html",
+    "main.41215f20.css.map": "/tamilprabaharancode/Shoppingcart/static/css/main.41215f20.css.map",
+    "main.ecae778d.js.map": "/tamilprabaharancode/Shoppingcart/static/js/main.ecae778d.js.map",
+    "453.34fc5c63.chunk.js.map": "/tamilprabaharancode/Shoppingcart/static/js/453.34fc5c63.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.41215f20.css",
+    "static/js/main.ecae778d.js"
+  ]
+}
